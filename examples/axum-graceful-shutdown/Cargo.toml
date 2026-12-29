@@ -2,6 +2,7 @@
 name = "demo-rust-axum-examples-axum-graceful-shutdown"
 version = "2.0.0"
 edition = "2024"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 license = "GPL-2.0 OR GPL-3.0"
 homepage = "https://github.com/joelparkerhenderson/demo-rust-axum"
